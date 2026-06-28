@@ -104,3 +104,8 @@ preview
 ```
 
 Cette approche constitue la base pour étendre FormerFill à d’autres familles de documents : fiscal, santé, juridique, logement, RH ou formulaires administratifs.
+
+
+## Technical notes
+
+- [Benchmark OCR/Layout — Liasse fiscale 2033](docs/benchmark-ocr-layout-2033.md)
